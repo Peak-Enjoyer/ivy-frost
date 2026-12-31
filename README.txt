@@ -1,9 +1,10 @@
 IVY FROST
 =========
 
-Version 3.1.0
+Version 3.2.0
 
-New in 3.1: New cooler picture, PC Load & Heat 2: one color from green to red.
+New in 3.2: Alt+C now shows the screen on the cooler even while another
+sync preset runs, and puts that preset back afterwards.
 
 The whole IVY Toolbox is included, so this version also has IVY Glow (the
 RGB lights inside the PC) and the Sync Presets tab.
