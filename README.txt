@@ -1,7 +1,10 @@
 IVY FROST
 =========
 
-Version 2.0.0
+Version 3.0.0
+
+The whole IVY Toolbox is included, so this version also has IVY Glow (the
+RGB lights inside the PC) and the Sync Presets tab.
 
 
 WHAT IT IS
@@ -15,7 +18,7 @@ screen of the water cooler. It replaces TRCC.
   - mirror, turn, zoom, move, speed, color shift and brightness
   - an overlay with temperature, load, speed, memory, time and date
 
-IVY Frost is a part of IVY Toolbox. The three apps are one program with one
+IVY Frost is a part of IVY Toolbox. The four apps are one program with one
 home screen. This project has the whole program, so it can be built and
 installed on its own.
 
@@ -77,11 +80,12 @@ WHAT IS IN THIS PROJECT
     src\media.rs, src\video.rs   read pictures and videos
     app\media\ivy               the 27 finished loops
     app\data\frost              your own animations
-  The rest is shared by the three apps. TECHNICAL.md has the details.
+  The rest is shared by all the apps. TECHNICAL.md has the details.
 
   To build it yourself: install Rust (https://rustup.rs), then run
-      cargo build --release --bin ivy_light --bin ivy_heat
+      cargo build --release --bin ivy_light --bin ivy_heat --bin ivy_ram
   and copy target\release\ivy_light.exe to app\IVY Toolbox.exe and
-  target\release\ivy_heat.exe to app\IVY Light Temperature.exe.
+  target\release\ivy_heat.exe to app\IVY Light Temperature.exe and
+  target\release\ivy_ram.exe to app\IVY Glow Memory.exe.
 
   NOT in here: the videos and frames of TRCC. They belong to Thermalright.
