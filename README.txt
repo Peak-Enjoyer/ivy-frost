@@ -1,0 +1,87 @@
+IVY FROST
+=========
+
+Version 2.0.0
+
+
+WHAT IT IS
+----------
+
+Shows loops, pictures, GIFs, videos and live PC numbers on the
+screen of the water cooler. It replaces TRCC.
+
+  - 27 loops made for it, five of them with a little pixel Claude
+  - your own files: PNG, JPG, GIF, WebP, MP4, MOV, MKV and more
+  - mirror, turn, zoom, move, speed, color shift and brightness
+  - an overlay with temperature, load, speed, memory, time and date
+
+IVY Frost is a part of IVY Toolbox. The three apps are one program with one
+home screen. This project has the whole program, so it can be built and
+installed on its own.
+
+
+WHAT YOU NEED FIRST
+-------------------
+
+  - Windows 11 (that is what it was made and tested on)
+  - a Thermalright Frozen Warframe Pro 360 with its 320 x 320 screen
+    (USB 87AD:70DB)
+
+
+HOW TO INSTALL
+--------------
+
+  1. On GitHub, open this project, click "Releases" on the right and
+     download the .zip file of the newest version.
+  2. Unzip it into a folder where it can stay, for example
+     Documents\IVY Toolbox. Keep all the files together.
+  3. Open "IVY Toolbox.exe". Windows may warn about an unknown program,
+     because it is home-made and not signed.
+  4. Close TRCC. Only one program can use the cooler. Then pick
+     IVY Frost on the home screen.
+
+Your settings are kept in the folder app\data (in the zip: data), next to
+the program.
+
+
+HOW TO USE IT
+-------------
+
+  Pick a loop, or drop your own file into the window.
+  Drag the parts of the overlay to where you want them.
+
+
+UPDATE
+------
+
+Close the program (right-click its icon next to the clock, then quit).
+Copy the new files over the old ones, but keep your "data" folder.
+
+
+REMOVE
+------
+
+Switch off "start with Windows" in the program, close it and delete its
+folder. If you let it read the CPU temperature, press "Stop reading the
+temperature" in the program first: that removes the helper.
+
+
+WHAT IS IN THIS PROJECT
+-----------------------
+
+  The files that belong to IVY Frost itself:
+    src\cooler.rs                talks to the screen
+    src\frost.rs                 plays and holds the library
+    src\overlay.rs               draws the numbers
+    src\loops.rs                 the loops made for it
+    src\media.rs, src\video.rs   read pictures and videos
+    app\media\ivy               the 27 finished loops
+    app\data\frost              your own animations
+  The rest is shared by the three apps. TECHNICAL.md has the details.
+
+  To build it yourself: install Rust (https://rustup.rs), then run
+      cargo build --release --bin ivy_light --bin ivy_heat
+  and copy target\release\ivy_light.exe to app\IVY Toolbox.exe and
+  target\release\ivy_heat.exe to app\IVY Light Temperature.exe.
+
+  NOT in here: the videos and frames of TRCC. They belong to Thermalright.
