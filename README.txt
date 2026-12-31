@@ -1,10 +1,9 @@
 IVY FROST
 =========
 
-Version 3.2.0
+Version 3.3.0
 
-New in 3.2: Alt+C now shows the screen on the cooler even while another
-sync preset runs, and puts that preset back afterwards.
+New in 3.3: Spin, a turning ring in step with the lights in the PC.
 
 The whole IVY Toolbox is included, so this version also has IVY Glow (the
 RGB lights inside the PC) and the Sync Presets tab.
