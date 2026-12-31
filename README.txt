@@ -1,7 +1,7 @@
 IVY FROST
 =========
 
-Version 3.3.1
+Version 3.4.0
 
 New in 3.3: Spin, a turning ring in step with the lights in the PC.
 
