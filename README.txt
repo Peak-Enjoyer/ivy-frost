@@ -1,7 +1,9 @@
 IVY FROST
 =========
 
-Version 3.4.1
+Version 3.5.0
+
+New in 3.5: IVY Halo, the LED strip in the room, from the PC (Bluetooth).
 
 New in 3.3: Spin, a turning ring in step with the lights in the PC.
 
@@ -20,7 +22,7 @@ screen of the water cooler. It replaces TRCC.
   - mirror, turn, zoom, move, speed, color shift and brightness
   - an overlay with temperature, load, speed, memory, time and date
 
-IVY Frost is a part of IVY Toolbox. The four apps are one program with one
+IVY Frost is a part of IVY Toolbox. The apps are one program with one
 home screen. This project has the whole program, so it can be built and
 installed on its own.
 
