@@ -1,7 +1,11 @@
 IVY FROST
 =========
 
-Version 4.1.0
+Version 4.2.0
+
+New in 4.2: with the preset Sound Mountains, the cooler moves with your music in
+the colors of your screen, linked with the lights in the PC ("Cooler: Color").
+Or the mountains take the colors of the screen.
 
 New in 4.1: IVY Touch, your Android phone in a window on the PC, over Wi-Fi.
 It uses scrcpy, which it gets from its makers on your click.
